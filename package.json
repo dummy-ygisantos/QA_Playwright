@@ -1,0 +1,18 @@
+{
+  "name": "qa_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "allure-run": "allure generate allure-results --single-file -o allure-report --clean && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "3.0.6"
+  }
+}

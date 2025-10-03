@@ -1,0 +1,112 @@
+[
+    {
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com",
+        "birthday": "01302020",
+        "address": "123 Main St",
+        "city": "Springfield",
+        "state": "IL",
+        "zipcode": "62704",
+        "password": "Password123!"
+    },
+    {
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "email": "jane.smith@example.com",
+        "birthday": "07251995",
+        "address": "456 Oak Ave",
+        "city": "Madison",
+        "state": "WI",
+        "zipcode": "53703",
+        "password": "SecurePass456!"
+    },
+    {
+        "first_name": "Alice",
+        "last_name": "Johnson",
+        "email": "alice.johnson@example.com",
+        "birthday": "04121988",
+        "address": "789 Pine Rd",
+        "city": "Denver",
+        "state": "CO",
+        "zipcode": "80203",
+        "password": "AlicePwd789!"
+    },
+    {
+        "first_name": "Bob",
+        "last_name": "Williams",
+        "email": "bob.williams@example.com",
+        "birthday": "12051992",
+        "address": "321 Maple St",
+        "city": "Austin",
+        "state": "TX",
+        "zipcode": "73301",
+        "password": "BobSecure321!"
+    },
+    {
+        "first_name": "Emily",
+        "last_name": "Brown",
+        "email": "emily.brown@example.com",
+        "birthday": "06031990",
+        "address": "654 Cedar Ave",
+        "city": "Seattle",
+        "state": "WA",
+        "zipcode": "98101",
+        "password": "EmilyPass654!"
+    },
+    {
+        "first_name": "Michael",
+        "last_name": "Davis",
+        "email": "michael.davis@example.com",
+        "birthday": "02281985",
+        "address": "987 Birch Blvd",
+        "city": "Columbus",
+        "state": "OH",
+        "zipcode": "43004",
+        "password": "MikeDavis987!"
+    },
+    {
+        "first_name": "Sarah",
+        "last_name": "Miller",
+        "email": "sarah.miller@example.com",
+        "birthday": "11151993",
+        "address": "159 Spruce Dr",
+        "city": "Portland",
+        "state": "OR",
+        "zipcode": "97201",
+        "password": "SarahM159!"
+    },
+    {
+        "first_name": "David",
+        "last_name": "Wilson",
+        "email": "david.wilson@example.com",
+        "birthday": "09071987",
+        "address": "753 Willow Ln",
+        "city": "Phoenix",
+        "state": "AZ",
+        "zipcode": "85001",
+        "password": "DavidW753!"
+    },
+    {
+        "first_name": "Laura",
+        "last_name": "Moore",
+        "email": "laura.moore@example.com",
+        "birthday": "05021991",
+        "address": "852 Aspen Ct",
+        "city": "Charlotte",
+        "state": "NC",
+        "zipcode": "28202",
+        "password": "LauraM852!"
+    },
+    {
+        "first_name": "Chris",
+        "last_name": "Taylor",
+        "email": "chris.taylor@example.com",
+        "birthday": "10101989",
+        "address": "246 Elm St",
+        "city": "Boston",
+        "state": "MA",
+        "zipcode": "02108",
+        "password": "ChrisT246!"
+    }
+]
